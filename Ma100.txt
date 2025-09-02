@@ -1,0 +1,9 @@
+def insert_after_node(self, node, data):
+	new_node = Node(data)
+	current = self.head
+	if not current: return None
+	while current != node: 
+		current = current.next
+		if current == None: return None
+	new_node.next = current.next
+	current.next = new_node
